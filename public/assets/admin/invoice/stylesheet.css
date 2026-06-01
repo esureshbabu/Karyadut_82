@@ -1,0 +1,185 @@
+
+@font-face {
+  font-family: 'Montserrat-Black';
+  src: url('../fonts/Montserrat-Black.eot?#iefix') format('embedded-opentype'),  url('../fonts/Montserrat-Black.otf')  format('opentype'),
+	     url('../fonts/Montserrat-Black.woff') format('woff'), url('../fonts/Montserrat-Black.ttf')  format('truetype'), url('../fonts/Montserrat-Black.svg#Montserrat-Black') format('svg');
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Montserrat-Bold';
+  src: url('../fonts/Montserrat-Bold.eot?#iefix') format('embedded-opentype'),  url('../fonts/Montserrat-Bold.otf')  format('opentype'),
+	     url('../fonts/Montserrat-Bold.woff') format('woff'), url('../fonts/Montserrat-Bold.ttf')  format('truetype'), url('../fonts/Montserrat-Bold.svg#Montserrat-Bold') format('svg');
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Montserrat-ExtraBold';
+  src: url('../fonts/Montserrat-ExtraBold.eot?#iefix') format('embedded-opentype'),  url('../fonts/Montserrat-ExtraBold.otf')  format('opentype'),
+	     url('../fonts/Montserrat-ExtraBold.woff') format('woff'), url('../fonts/Montserrat-ExtraBold.ttf')  format('truetype'), url('../fonts/Montserrat-ExtraBold.svg#Montserrat-ExtraBold') format('svg');
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Montserrat-Light';
+  src: url('../fonts/Montserrat-Light.eot?#iefix') format('embedded-opentype'),  url('../fonts/Montserrat-Light.otf')  format('opentype'),
+	     url('../fonts/Montserrat-Light.woff') format('woff'), url('../fonts/Montserrat-Light.ttf')  format('truetype'), url('../fonts/Montserrat-Light.svg#Montserrat-Light') format('svg');
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Montserrat-Hairline';
+  src: url('../fonts/Montserrat-Hairline.eot?#iefix') format('embedded-opentype'),  url('../fonts/Montserrat-Hairline.otf')  format('opentype'),
+	     url('../fonts/Montserrat-Hairline.woff') format('woff'), url('../fonts/Montserrat-Hairline.ttf')  format('truetype'), url('../fonts/Montserrat-Hairline.svg#Montserrat-Hairline') format('svg');
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Montserrat-Regular';
+  src: url('../fonts/Montserrat-Regular.eot?#iefix') format('embedded-opentype'),  url('../fonts/Montserrat-Regular.otf')  format('opentype'),
+	     url('../fonts/Montserrat-Regular.woff') format('woff'), url('../fonts/Montserrat-Regular.ttf')  format('truetype'), url('../fonts/Montserrat-Regular.svg#Montserrat-Regular') format('svg');
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Montserrat-SemiBold';
+  src: url('../fonts/Montserrat-SemiBold.eot?#iefix') format('embedded-opentype'),  url('../fonts/Montserrat-SemiBold.otf')  format('opentype'),
+	     url('../fonts/Montserrat-SemiBold.woff') format('woff'), url('../fonts/Montserrat-SemiBold.ttf')  format('truetype'), url('../fonts/Montserrat-SemiBold.svg#Montserrat-SemiBold') format('svg');
+  font-weight: normal;
+  font-style: normal;
+}
+
+
+@font-face {
+        font-family: "Roboto Light";
+        src: url('../fonts/685607911-Roboto-Light.eot');
+        src: url('../fonts/685607911-Roboto-Light.eot?#iefix') format('embedded-opentype'),
+        url('../fonts/685607911-Roboto-Light.svg#Roboto Light') format('svg'),
+        url('../fonts/685607911-Roboto-Light.woff') format('woff'),
+        url('../fonts/685607911-Roboto-Light.ttf') format('truetype');
+        font-weight: normal;
+        font-style: normal;
+    }
+
+@font-face {
+        font-family: "Roboto Condensed";
+        src: url('../fonts/107818604-RobotoCondensed-Bold.eot');
+        src: url('../fonts/107818604-RobotoCondensed-Bold.eot?#iefix') format('embedded-opentype'),
+        url('../fonts/107818604-RobotoCondensed-Bold.svg#Roboto Condensed') format('svg'),
+        url('../fonts/107818604-RobotoCondensed-Bold.woff') format('woff'),
+        url('../fonts/107818604-RobotoCondensed-Bold.ttf') format('truetype');
+        font-weight: normal;
+        font-style: normal;
+    } 
+ 
+ 
+@font-face {
+        font-family: "Square721 BT";
+        src: url('../fonts/793458-sqr721n.eot');
+        src: url('../fonts/793458-sqr721n.eot?#iefix') format('embedded-opentype'),
+        url('../fonts/793458-sqr721n.svg#Square721 BT') format('svg'),
+        url('../fonts/793458-sqr721n.woff') format('woff'),
+        url('../fonts/793458-sqr721n.ttf') format('truetype');
+        font-weight: normal;
+        font-style: normal;
+    }
+@font-face {
+    font-family: 'RobotoMedium';
+    src: url('../fonts/roboto-medium.eot');
+    src: url('../fonts/roboto-medium.eot') format('embedded-opentype'),
+         url('../fonts/roboto-medium.woff') format('woff'),
+         url('../fonts/roboto-medium.ttf') format('truetype'),
+         url('../fonts/roboto-medium.svg#RobotoMedium') format('svg');
+}
+@font-face {
+    font-family: 'RobotoLight';
+    src: url('../fonts/roboto-light.eot');
+    src: url('../fonts/roboto-light.eot') format('embedded-opentype'),
+         url('../fonts/roboto-light.woff') format('woff'),
+         url('../fonts/roboto-light.ttf') format('truetype'),
+         url('../fonts/roboto-light.svg#RobotoLight') format('svg');
+}
+@font-face {
+    font-family: 'RobotoCondensedRegular';
+    src: url('../fonts/robotocondensed-regular.eot');
+    src: url('../fonts/robotocondensed-regular.eot') format('embedded-opentype'),
+         url('../fonts/robotocondensed-regular.woff') format('woff'),
+         url('../fonts/robotocondensed-regular.ttf') format('truetype'),
+         url('../fonts/robotocondensed-regular.svg#RobotoCondensedRegular') format('svg');
+}
+
+@font-face {
+        font-family: "Square721 BT";
+        src: url('../fonts/515106202-sqr721n.eot');
+        src: url('../fonts/515106202-sqr721n.eot?#iefix') format('embedded-opentype'),
+        url('../fonts/515106202-sqr721n.svg#Square721 BT') format('svg'),
+        url('../fonts/515106202-sqr721n.woff') format('woff'),
+        url('../fonts/515106202-sqr721n.ttf') format('truetype');
+        font-weight: normal;
+        font-style: normal;
+    }
+@font-face {
+        font-family: "Roboto Condensed Light";
+        src: url('../fonts/666229249-RobotoCondensed-LightItalic.eot');
+        src: url('../fonts/666229249-RobotoCondensed-LightItalic.eot?#iefix') format('embedded-opentype'),
+        url('../fonts/666229249-RobotoCondensed-LightItalic.svg#Roboto Condensed Light') format('svg'),
+        url('../fonts/666229249-RobotoCondensed-LightItalic.woff') format('woff'),
+        url('../fonts/666229249-RobotoCondensed-LightItalic.ttf') format('truetype');
+        font-weight: normal;
+        font-style: normal;
+    }
+ 
+
+@font-face {
+  font-family: 'Roboto-Regular';
+  src: url('../fonts/Roboto-Regular.eot?#iefix') format('embedded-opentype'),  url('../fonts/Roboto-Regular.woff') format('woff'), url('../fonts/Roboto-Regular.ttf')  format('truetype'), url('../fonts/Roboto-Regular.svg#Roboto-Regular') format('svg');
+  font-weight: normal;
+  font-style: normal;
+}
+
+
+
+
+@font-face {
+  font-family: 'Poppins-Regular';
+  src: url('../fonts/Poppins-Regular.eot?#iefix') format('embedded-opentype'),  url('../fonts/Poppins-Regular.woff') format('woff'), url('../fonts/Poppins-Regular.ttf')  format('truetype'), url('../fonts/Poppins-Regular.svg#Poppins-Regular') format('svg');
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Poppins-Light';
+  src: url('../fonts/Poppins-Light.eot?#iefix') format('embedded-opentype'),  url('../fonts/Poppins-Light.woff') format('woff'), url('../fonts/Poppins-Light.ttf')  format('truetype'), url('../fonts/Poppins-Light.svg#Poppins-Light') format('svg');
+  font-weight: normal;
+  font-style: normal;
+}
+@font-face {
+  font-family: 'Poppins-Medium';
+  src: url('../fonts/Poppins-Medium.eot?#iefix') format('embedded-opentype'),  url('../fonts/Poppins-Medium.woff') format('woff'), url('../fonts/Poppins-Medium.ttf')  format('truetype'), url('../fonts/Poppins-Medium.svg#Poppins-Medium') format('svg');
+  font-weight: normal;
+  font-style: normal;
+}
+@font-face {
+  font-family: 'Poppins-SemiBold';
+  src: url('../fonts/Poppins-SemiBold.eot?#iefix') format('embedded-opentype'),  url('../fonts/Poppins-SemiBold.woff') format('woff'), url('../fonts/Poppins-SemiBold.ttf')  format('truetype'), url('../fonts/Poppins-SemiBold.svg#Poppins-SemiBold') format('svg');
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+    font-family: 'TrajanProRegular';
+    src: url('../fonts/TrajanProRegular.eot');
+    src: url('../fonts/TrajanProRegular.eot') format('embedded-opentype'),
+         url('../fonts/TrajanProRegular.woff2') format('woff2'),
+         url('../fonts/TrajanProRegular.woff') format('woff'),
+         url('../fonts/TrajanProRegular.ttf') format('truetype'),
+         url('../fonts/TrajanProRegular.svg#TrajanProRegular') format('svg');
+}
+
+

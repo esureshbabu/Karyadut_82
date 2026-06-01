@@ -1,0 +1,55 @@
+karyadut/
+├── public/                    ← web server points HERE
+│   ├── index.php
+│   ├── .htaccess
+│   └── assets/
+│       ├── frontend/          ← CSS/JS/images for frontend
+│       └── admin/             ← CSS/JS/images for admin
+│
+├── app/
+│   ├── Config/
+│   │   ├── Routes.php         ← frontend + admin routes
+│   │   ├── App.php
+│   │   └── Database.php
+│   ├── Controllers/
+│   │   └── BaseController.php
+│   ├── Models/                ← shared models
+│   ├── Libraries/             ← shared libraries/helpers
+│   │
+│   ├── Themes/                ← template themes
+│   │   ├── frontend/          ← single page frontend theme
+│   │   │   ├── layouts/
+│   │   │   │   └── main.php
+│   │   │   ├── partials/
+│   │   │   │   ├── header.php
+│   │   │   │   └── footer.php
+│   │   │   └── pages/
+│   │   │       └── home.php
+│   │   └── admin/             ← admin portal theme
+│   │       ├── layouts/
+│   │       │   └── main.php
+│   │       ├── partials/
+│   │       │   ├── sidebar.php
+│   │       │   └── navbar.php
+│   │       └── pages/
+│   │
+│   └── Modules/               ← admin module system
+│       ├── Dashboard/
+│       │   ├── Controllers/
+│       │   ├── Models/
+│       │   ├── Views/
+│       │   └── Config/Routes.php
+│       ├── Users/
+│       │   ├── Controllers/
+│       │   ├── Models/
+│       │   ├── Views/
+│       │   └── Config/Routes.php
+│       ├── Settings/
+│       └── Reports/
+│
+├── writable/
+├── vendor/
+├── tests/
+├── .env
+├── composer.json
+└── spark

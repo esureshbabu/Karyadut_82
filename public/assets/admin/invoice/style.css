@@ -1,0 +1,302 @@
+  @charset "UTF-8";
+
+
+@font-face {
+  font-family: 'Montserrat-Black';
+  src: url('../fonts/Montserrat-Black.eot?#iefix') format('embedded-opentype'),  url('../fonts/Montserrat-Black.otf')  format('opentype'),
+	     url('../fonts/Montserrat-Black.woff') format('woff'), url('../fonts/Montserrat-Black.ttf')  format('truetype'), url('../fonts/Montserrat-Black.svg#Montserrat-Black') format('svg');
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Montserrat-Bold';
+  src: url('../fonts/Montserrat-Bold.eot?#iefix') format('embedded-opentype'),  url('../fonts/Montserrat-Bold.otf')  format('opentype'),
+	     url('../fonts/Montserrat-Bold.woff') format('woff'), url('../fonts/Montserrat-Bold.ttf')  format('truetype'), url('../fonts/Montserrat-Bold.svg#Montserrat-Bold') format('svg');
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Montserrat-ExtraBold';
+  src: url('../fonts/Montserrat-ExtraBold.eot?#iefix') format('embedded-opentype'),  url('../fonts/Montserrat-ExtraBold.otf')  format('opentype'),
+	     url('../fonts/Montserrat-ExtraBold.woff') format('woff'), url('../fonts/Montserrat-ExtraBold.ttf')  format('truetype'), url('../fonts/Montserrat-ExtraBold.svg#Montserrat-ExtraBold') format('svg');
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Montserrat-Light';
+  src: url('../fonts/Montserrat-Light.eot?#iefix') format('embedded-opentype'),  url('../fonts/Montserrat-Light.otf')  format('opentype'),
+	     url('../fonts/Montserrat-Light.woff') format('woff'), url('../fonts/Montserrat-Light.ttf')  format('truetype'), url('../fonts/Montserrat-Light.svg#Montserrat-Light') format('svg');
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Montserrat-Hairline';
+  src: url('../fonts/Montserrat-Hairline.eot?#iefix') format('embedded-opentype'),  url('../fonts/Montserrat-Hairline.otf')  format('opentype'),
+	     url('../fonts/Montserrat-Hairline.woff') format('woff'), url('../fonts/Montserrat-Hairline.ttf')  format('truetype'), url('../fonts/Montserrat-Hairline.svg#Montserrat-Hairline') format('svg');
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Montserrat-Regular';
+  src: url('../fonts/Montserrat-Regular.eot?#iefix') format('embedded-opentype'),  url('../fonts/Montserrat-Regular.otf')  format('opentype'),
+	     url('../fonts/Montserrat-Regular.woff') format('woff'), url('../fonts/Montserrat-Regular.ttf')  format('truetype'), url('../fonts/Montserrat-Regular.svg#Montserrat-Regular') format('svg');
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Montserrat-SemiBold';
+  src: url('../fonts/Montserrat-SemiBold.eot?#iefix') format('embedded-opentype'),  url('../fonts/Montserrat-SemiBold.otf')  format('opentype'),
+	     url('../fonts/Montserrat-SemiBold.woff') format('woff'), url('../fonts/Montserrat-SemiBold.ttf')  format('truetype'), url('../fonts/Montserrat-SemiBold.svg#Montserrat-SemiBold') format('svg');
+  font-weight: normal;
+  font-style: normal;
+}
+
+
+@font-face {
+        font-family: "Roboto Light";
+        src: url('../fonts/685607911-Roboto-Light.eot');
+        src: url('../fonts/685607911-Roboto-Light.eot?#iefix') format('embedded-opentype'),
+        url('../fonts/685607911-Roboto-Light.svg#Roboto Light') format('svg'),
+        url('../fonts/685607911-Roboto-Light.woff') format('woff'),
+        url('../fonts/685607911-Roboto-Light.ttf') format('truetype');
+        font-weight: normal;
+        font-style: normal;
+    }
+
+@font-face {
+        font-family: "Roboto Condensed";
+        src: url('../fonts/107818604-RobotoCondensed-Bold.eot');
+        src: url('../fonts/107818604-RobotoCondensed-Bold.eot?#iefix') format('embedded-opentype'),
+        url('../fonts/107818604-RobotoCondensed-Bold.svg#Roboto Condensed') format('svg'),
+        url('../fonts/107818604-RobotoCondensed-Bold.woff') format('woff'),
+        url('../fonts/107818604-RobotoCondensed-Bold.ttf') format('truetype');
+        font-weight: normal;
+        font-style: normal;
+    } 
+ 
+ 
+@font-face {
+        font-family: "Square721 BT";
+        src: url('../fonts/793458-sqr721n.eot');
+        src: url('../fonts/793458-sqr721n.eot?#iefix') format('embedded-opentype'),
+        url('../fonts/793458-sqr721n.svg#Square721 BT') format('svg'),
+        url('../fonts/793458-sqr721n.woff') format('woff'),
+        url('../fonts/793458-sqr721n.ttf') format('truetype');
+        font-weight: normal;
+        font-style: normal;
+    }
+@font-face {
+    font-family: 'RobotoMedium';
+    src: url('../fonts/roboto-medium.eot');
+    src: url('../fonts/roboto-medium.eot') format('embedded-opentype'),
+         url('../fonts/roboto-medium.woff') format('woff'),
+         url('../fonts/roboto-medium.ttf') format('truetype'),
+         url('../fonts/roboto-medium.svg#RobotoMedium') format('svg');
+}
+@font-face {
+    font-family: 'RobotoLight';
+    src: url('../fonts/roboto-light.eot');
+    src: url('../fonts/roboto-light.eot') format('embedded-opentype'),
+         url('../fonts/roboto-light.woff') format('woff'),
+         url('../fonts/roboto-light.ttf') format('truetype'),
+         url('../fonts/roboto-light.svg#RobotoLight') format('svg');
+}
+@font-face {
+    font-family: 'RobotoCondensedRegular';
+    src: url('../fonts/robotocondensed-regular.eot');
+    src: url('../fonts/robotocondensed-regular.eot') format('embedded-opentype'),
+         url('../fonts/robotocondensed-regular.woff') format('woff'),
+         url('../fonts/robotocondensed-regular.ttf') format('truetype'),
+         url('../fonts/robotocondensed-regular.svg#RobotoCondensedRegular') format('svg');
+}
+
+@font-face {
+        font-family: "Square721 BT";
+        src: url('../fonts/515106202-sqr721n.eot');
+        src: url('../fonts/515106202-sqr721n.eot?#iefix') format('embedded-opentype'),
+        url('../fonts/515106202-sqr721n.svg#Square721 BT') format('svg'),
+        url('../fonts/515106202-sqr721n.woff') format('woff'),
+        url('../fonts/515106202-sqr721n.ttf') format('truetype');
+        font-weight: normal;
+        font-style: normal;
+    }
+@font-face {
+        font-family: "Roboto Condensed Light";
+        src: url('../fonts/666229249-RobotoCondensed-LightItalic.eot');
+        src: url('../fonts/666229249-RobotoCondensed-LightItalic.eot?#iefix') format('embedded-opentype'),
+        url('../fonts/666229249-RobotoCondensed-LightItalic.svg#Roboto Condensed Light') format('svg'),
+        url('../fonts/666229249-RobotoCondensed-LightItalic.woff') format('woff'),
+        url('../fonts/666229249-RobotoCondensed-LightItalic.ttf') format('truetype');
+        font-weight: normal;
+        font-style: normal;
+    }
+ 
+
+@font-face {
+  font-family: 'Roboto-Regular';
+  src: url('../fonts/Roboto-Regular.eot?#iefix') format('embedded-opentype'),  url('../fonts/Roboto-Regular.woff') format('woff'), url('../fonts/Roboto-Regular.ttf')  format('truetype'), url('../fonts/Roboto-Regular.svg#Roboto-Regular') format('svg');
+  font-weight: normal;
+  font-style: normal;
+}
+
+
+
+
+@font-face {
+  font-family: 'Poppins-Regular';
+  src: url('../fonts/Poppins-Regular.eot?#iefix') format('embedded-opentype'),  url('../fonts/Poppins-Regular.woff') format('woff'), url('../fonts/Poppins-Regular.ttf')  format('truetype'), url('../fonts/Poppins-Regular.svg#Poppins-Regular') format('svg');
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Poppins-Light';
+  src: url('../fonts/Poppins-Light.eot?#iefix') format('embedded-opentype'),  url('../fonts/Poppins-Light.woff') format('woff'), url('../fonts/Poppins-Light.ttf')  format('truetype'), url('../fonts/Poppins-Light.svg#Poppins-Light') format('svg');
+  font-weight: normal;
+  font-style: normal;
+}
+@font-face {
+  font-family: 'Poppins-Medium';
+  src: url('../fonts/Poppins-Medium.eot?#iefix') format('embedded-opentype'),  url('../fonts/Poppins-Medium.woff') format('woff'), url('../fonts/Poppins-Medium.ttf')  format('truetype'), url('../fonts/Poppins-Medium.svg#Poppins-Medium') format('svg');
+  font-weight: normal;
+  font-style: normal;
+}
+@font-face {
+  font-family: 'Poppins-SemiBold';
+  src: url('../fonts/Poppins-SemiBold.eot?#iefix') format('embedded-opentype'),  url('../fonts/Poppins-SemiBold.woff') format('woff'), url('../fonts/Poppins-SemiBold.ttf')  format('truetype'), url('../fonts/Poppins-SemiBold.svg#Poppins-SemiBold') format('svg');
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+    font-family: 'TrajanProRegular';
+    src: url('../fonts/TrajanProRegular.eot');
+    src: url('../fonts/TrajanProRegular.eot') format('embedded-opentype'),
+         url('../fonts/TrajanProRegular.woff2') format('woff2'),
+         url('../fonts/TrajanProRegular.woff') format('woff'),
+         url('../fonts/TrajanProRegular.ttf') format('truetype'),
+         url('../fonts/TrajanProRegular.svg#TrajanProRegular') format('svg');
+}
+
+
+/* RESET */
+html, body, div, span, object, iframe, h1, h2, h3, h4, h5, h6, p, blockquote, pre, a, abbr, address, cite, code, del, dfn, em, font, img, ins, kbd, q, samp, small, strong, sub, sup, var, dl, dt, dd, ol, ul, li, fieldset, form, label, legend, table, caption, tbody, tfoot, thead, tr, th, td, header, nav, article, aside, footer, hgroup, section {
+	margin: 0;
+	padding: 0;
+	border: 0;
+	outline: 0;
+	font-weight: inherit;
+	font-style: inherit;
+	font-size: 100%;
+	font-family: inherit; 
+	/*font-family: 'Open Sans', sans-serif;*/
+	
+	
+	
+}
+
+body{ height:100%;}
+html{ height:100%;}
+
+a{text-decoration:none !important;}
+html{ height:100%;}
+:focus, :active { outline: 0 }
+
+ol, ul { list-style: none }
+
+blockquote:before, blockquote:after { content: "" }
+blockquote { quotes: "" "" }
+
+header, nav, article, aside, footer, hgroup, section { display: block }
+
+/* Clearfix */
+.clearfix:after {
+	visibility: hidden;
+	display: block;
+	font-size: 0;
+	content: " ";
+	clear: both;
+	height: 0; font-weight:normal;
+}
+* html .clearfix             { zoom: 1 } /* IE6 */
+*:first-child+html .clearfix { zoom: 1 } /* IE7 */
+.left_r {float: left;}
+.right_r { float: right; }
+.clear { clear: both; }
+.img100 img{ width:100%;}
+
+.align_left {text-align: left;}
+.align_right {text-align: right;}
+.center { text-align: center; }
+
+.display_none { display: none; }
+.display_block { display: block;}
+.absolute { position: absolute; }
+/*==============*/
+
+.profile-box-cc.myorder tr td{ padding:0px 10px 15px 0;}
+.profile-box-cc{ border:1px solid #e6e6e6; padding:30px 55px; display:table; width:100%;}
+.profile-box-cc.myorder h1{font-family:'Roboto', sans-serif;color:#22b573;font-size: 18px;; margin-bottom:10px;}
+.profile-box-cc.myorder h6{font-family:'Roboto', sans-serif;color:#999999;font-size:12px; margin-bottom:10px;}
+.profile-box-cc.myorder h4{font-family:'Roboto', sans-serif;color:#999999;font-size:18px; margin-bottom:5px;}
+.profile-box-cc.myorder h5{font-family:'Roboto', sans-serif;color:#333;font-size:15px; margin-bottom:10px;}
+
+
+.mail-wrapp{ width:880px; margin:15px auto; /*padding:40px;*/padding: 1px 40px 40px; border:1px solid #F0F0F0;}
+.header-mail{ border-bottom:3px solid #363636; padding-bottom:10px; display:table; width: 100%;}
+.logo-left{ float:left;}
+.order-id-right{ width: 320px; float: right; padding-top: 15px;}
+.order-id-right h2{font-family: 'Poppins', sans-serif;font-size:17px;font-weight:500;}
+.order-id-right h2 span{padding-left:15px;color: #7C7C7C;}
+
+.track-order{ display:block;margin-top:19px;}
+.content-area{ padding:15px 0;}
+.content-area p{font-family: 'Poppins', sans-serif;font-size:13.9px;font-weight:400; color:#605d5d;}
+.content-area h4{font-family: 'Poppins', sans-serif;font-size:13.9px;font-weight:700; color:#2A2A2A; padding:10px 0;
+margin-top:15px;border-bottom:2px solid #999;}
+
+.table-style{ margin:20px 0;}
+.table-style td{width:50%;}
+.table-style p{ padding:6px 0;}
+.table-style p span{ color:#000;padding-left: 15px; font-weight:500;}
+.table-style h3{font-family: 'Poppins', sans-serif;font-size:13.9px;color:#000;font-weight:500;}
+
+.heading-table{background:#bfbfbf;}
+.heading-table td { padding:12px 11px !important; background:#bfbfbf;}
+.heading-table td h2{ font-family: 'Poppins', sans-serif;font-size:13.9px;font-weight:600; color:#232323;}
+
+.items-deatl{font-family: 'Poppins', sans-serif;font-size:13.9px;font-weight:400; color:#5A5A5A;}
+.items-deatl td{ padding:5px;}
+
+.iteam-total{}
+.cc-tt{ width:50%;float:left;}
+.items-deatl{}
+.items-deatl h5{ text-align:right;}
+.grand-total{ padding:5px 0; background:#ebebeb; width:100%;}
+.iteam-total-main{}
+.iteam-total-main h3{font-family: 'Poppins', sans-serif;font-size:13.9px;font-weight:500;color:#43a009;
+	}
+.main-total-amt{font-weight:600;color:#43a009; font-size:18px;}
+.customer-name-address h2{ font-family: 'Poppins', sans-serif;font-size:15.2px;font-weight:700;color:#272727; padding:10px 0;}
+
+/*====*/
+.app-available-wrapp{border-top: 3px solid #363636; padding:12px 0; margin-top: 17px;}
+.app-available-wrapp h2{font-family: 'Poppins', sans-serif;font-size:14.9px;font-weight:400; color:#3A3A3A; float:left;}
+.app-available-wrapp h2 span{float: left;display: block;
+    margin-right: 10px;}
+.app-available-wrapp h2 a{ display:block; float:left;}
+
+.app-available-wrapp h3{font-family: 'Poppins', sans-serif;font-size:14.9px;font-weight:400; color:#3A3A3A; float:right;}
+.app-available-wrapp h3 span{float: left;display: block;}
+.app-available-wrapp h3 a{ display:block; float:left; margin:0 0 0 5px;}
+
+
+
+
+

@@ -1,0 +1,466 @@
+
+@media (min-width: 1199px) {
+.animateblockxl.scale {
+	transform: scale(0);
+}
+.animateblockxl.scale.animated {
+	transform: scale(1);
+}
+.animateblockxl {
+	opacity: 0;
+	-webkit-transition: all 0.55s linear;
+	-moz-transition: all 0.55s linear;
+	transition: all 0.55s linear;
+}
+.animateblockxl.animated {
+	opacity: 1;
+}
+.navbar-nav > li.menuli > a:hover, .navbar-nav > li.menuli > a.highlighted {
+	background: #f7b91f;
+	color: #fff;
+}
+.navbar-nav > li.menuli:hover .sub-arrow {
+	border-color: #fff transparent transparent;
+}
+}
+
+@media (min-width: 992px) and (max-width: 1200px) {
+.mylogo {
+	max-width: 170px;
+	padding: 15px 0;
+}
+.mylogo img {
+	width: 100%;
+}
+}
+
+@media (max-width: 1199px) {
+.innercols {
+	min-height: 280px;
+}
+.nonetwo {
+	display: none;
+}
+.fulatwo {
+	width: 100%;
+}
+.navbar-nav > li {
+	margin: 0;
+}
+.navbar-nav > li.menuli > a {
+	padding: 0 5px;
+}
+.inerbord {
+	max-height: 210px;
+	min-height: 210px;
+}
+.imageblog img {
+	width: 100%;
+}
+}
+
+@media (max-width: 991px) {
+.tabadj2 {
+	margin-top: 30px;
+	float: right;
+	width: 100%;
+}
+
+.right-mob-hide {
+    display: none !important;
+}
+
+.phoneimg {
+	display: table;
+	float: none;
+	margin: 0 auto;
+}
+.tabadj {
+	width: 100%;
+}
+.navbar-toggle {
+	display: block;
+}
+.mynavbar .navbar-toggle {
+	margin: 20px 15px 0 0;
+}
+.mynavbar .navbar-toggle .icon-bar {
+	background-color: #eea308;
+}
+.ritsec {
+	background: none repeat scroll 0 0 #fff;
+	float: none;
+	margin: 0 -15px;
+}
+.navbar-nav > li.menuli > a {
+	line-height: 50px;
+	padding: 0 15px;
+}
+.navbar-nav .open .dropdown-menu > li > a {
+	background: none repeat scroll 0 0 #eee;
+	border-bottom: 1px solid #fff;
+	transition: none 0s ease 0s;
+}
+.navbar-nav .open .dropdown-menu > li > a:hover {
+	color: #333;
+}
+.navbar-nav .collapsible ul .dropdown-menu > li > a, .navbar-nav .collapsible ul .dropdown-menu .dropdown-header {
+	background: #ddd;
+}
+.lefticon {
+	float: left;
+	height: 62px;
+	margin-right: 5px;
+	width: 56px;
+}
+.sprite.lefticon {
+	background-position: -8px -30px;
+}
+.innericon {
+	margin: 0 0 0 -6px;
+}
+.hfourhed {
+	font-size: 18px;
+	margin: 0;
+}
+.award > img {
+	width: 100%;
+}
+.mobico {
+	margin-right: 5px;
+}
+.tipbottom {
+	display: none;
+}
+.fukl {
+	text-align: center;
+	width: 100%;
+}
+.fulatnine {
+	width: 100%;
+	text-align: center;
+}
+.martop {
+	margin-top: 20px;
+}
+.fulninefifty {
+	clear: both;
+	display: table;
+	float: none;
+	margin: 0 auto;
+}
+.fulninefifty ul {
+	display: table;
+	margin: 0 auto;
+}
+.fulninefiftyxl {
+	display: block;
+	margin: 10px 0 0;
+	overflow: hidden;
+	text-align: center;
+	width: 100%;
+}
+.copyrit {
+	text-align: center;
+}
+.mylogo {
+	margin-left: 15px;
+}
+.fulnu {
+	float: left;
+	width: 100%;
+}
+.marbtm20 {
+	margin-bottom: 15px;
+}
+.iinerget {
+	margin: 0;
+	padding: 0 5px 0 15px;
+	width: 100%;
+}
+.rowform {
+	width: 50%;
+}
+.rowform.rowalful {
+	width: 100%;
+}
+.navbar-nav > li.menuli.menulixl {
+	clear: both;
+}
+}
+
+@media (max-width: 900px) {
+.navbar-nav .open .dropdown-menu > li.col-xs-4, .navbar-nav .open .dropdown-menu > li.col-xs-6 {
+	width: 100%;
+}
+}
+
+@media (max-width: 850px) {
+.livecol {
+	width: 33.333%
+}
+.gridsu .col-xs-4 {
+	width: 50%;
+}
+}
+
+@media (max-width: 768px) {
+.statsimage {
+	display: none;
+}
+.job-sft {    
+	background-repeat: no-repeat;
+    background-size: cover;}
+ .whoare { margin-top: 0px;} 
+ .help-story__visual { width: 100%;}  
+ .help-story { margin-top: 0px;}
+ .help-story__container { position: relative; transform:none; left: inherit; top: inherit;}
+ .key-benefit-block {grid-template-columns: repeat(1,1fr); -ms-grid-columns: (1fr)[1]; height: auto;}
+ .margin100, .margin120, .margin200{ margin-top: 10px;}
+.jobfeatures:after, .splthrwho:after, .job-skew:after, .help-story__visual { display: none;}
+.whitebx { width: 100%;}
+.featform { margin-top: 0px !important;}
+.no_margin.av_one_third { width: 100%; display: block;}
+.backgroundbg {
+    background: url(../travel/ATM-Dubai-2019-mobile.jpg) no-repeat center center;
+    -webkit-background-size: 100%;
+    -moz-background-size: 100%;
+    -o-background-size: 100%;
+    background-size: 100%;
+    }
+.bigcptn {
+	font-size: 36px;
+	margin: 0 0 20px;
+}
+.bigcptn h1 {
+	font-size: 36px;
+}
+.smlcptnt {
+	font-size: 20px;
+	margin: 0 0 40px;
+}
+.fity .lokopo {
+	width: 100%;
+}
+.tabletful {
+	width: 100%;
+	padding: 0;
+}
+.bordrt {
+	border-right: 0;
+	padding-right: 0px;
+}
+.lopdivd {
+	padding: 0;
+}
+.tabto {
+	margin-top: 15px;
+}
+.litik {
+	width: 100%;
+}
+.toprit {
+	display: none;
+}
+.halftab {
+	float: left;
+	margin-bottom: 20px;
+	width: 50%;
+}
+.pagehed {
+	font-size: 30px;
+}
+.iinerfully .col-xs-4 {
+	width: 50%;
+}
+figure.effect-apollo img {
+	width: 100%;
+}
+.fulpad {
+	width: 100%;
+}
+.fullheading {
+	padding: 20px 0;
+}
+.innerheading {
+	font-size: 30px;
+}
+.phoneimg img {
+	width: 100%;
+}
+.appstart {
+	font-size: 24px;
+	padding: 10px 30px;
+}
+.mynavbarxl.fixed {
+	position: static;
+}
+.fixeddown {
+	margin-top: 0;
+}
+.innercols {
+	min-height: 200px;
+}
+}
+
+@media (max-width: 700px) {
+.portul .q {
+	height: auto;
+	width: 100%;
+}
+#x {
+	max-width: 400px;
+}
+.fulling {
+	width: 100%;
+	margin-bottom: 15px;
+}
+.iinerfuling {
+	margin: 0 -15px;
+}
+.fulat550 {
+	padding: 0;
+}
+.padside {
+	padding: 0 15px;
+}
+.iinerfuling {
+	margin: 0 -10px;
+}
+}
+
+@media (max-width: 650px) {
+.fullatsix {
+	width: 100%;
+	margin-bottom: 20px;
+}
+.phoneimg {
+	margin-top: 0;
+	max-width: 160px;
+}
+}
+
+@media (max-width: 600px) {
+.iinerfully .col-xs-4 {
+	min-height: 0;
+	width: 100%;
+}
+
+.bulletluyo {
+    width: 100%;
+}
+
+.padipad {
+    display: none;
+}
+
+.testipora {
+	padding: 0;
+}
+}
+
+@media (max-width: 550px) {
+.fulat550 {
+	float: left;
+	width: 100%;
+}
+.seticons {
+    display: none;
+} 
+.partnerpro { display: none !important; }
+.software-box { margin:0 0px 75px; }
+.soft-product { padding-bottom: 22px; }
+.no_margin.av_one_third { padding: 10px 15px;}
+.normalpara1 {
+	text-align: center;
+}
+.paragraph .normalpara1, .awardparaxl .normalpara1 {
+	text-align: left;
+}
+.award > img {
+	max-width: 300px;
+}
+.livecol {
+	width: 100%
+}
+.qtfa.fa {
+	margin: 0;
+	font-size: 16px;
+}
+.awardpara {
+	margin-bottom: 20px;
+}
+.iinerfullyxl .col-xs-3 {
+	width: 50%;
+}
+.award {
+	margin-top: 0;
+}
+.innercols {
+	min-height: 240px;
+}
+}
+
+@media (max-width: 500px) {
+.gridsu .col-xs-4 {
+	width: 100%;
+}
+.schedulemeeting { display: none; }
+.sboxmb { margin-bottom: 75px !important; }
+.sboxmblast { margin-bottom: 20px !important; }
+.innercols {
+	min-height: 0;
+}
+.golu.effect-goliath img {
+	width: 100%;
+}
+.halftab {
+	width: 100%;
+}
+.tabadj {
+	width: 100%;
+}
+.phoneimg {
+	display: table;
+	float: none;
+	margin: auto;
+	max-width: 160px;
+	text-align: center;
+}
+.bigcptn {
+	font-size: 30px; margin-top: 50px;
+}
+.bigcptn h1 {
+	font-size: 30px;
+}
+.ltstk {
+	padding: 15px 10%;
+}
+}
+
+@media (max-width: 450px) {
+.rowform {
+	width: 100%; clear: both;
+}
+}
+
+@media (max-width: 450px) {
+#clients .item > img {
+	max-width: 150px;
+}
+.leftptl {
+	display: table;
+	float: none;
+	margin: 0 auto 20px;
+	width: 110px;
+}
+.mobihead {
+}
+}
+
+@media (max-width: 450px) {
+.appstart {
+	font-size: 18px;
+	padding: 10px 20px;
+}
+}
